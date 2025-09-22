@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Surat Rujukan</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="wrapper">
+        <img class="logo" src="/gambar/logobpjs.png" alt="" />
+        <h2 class="judul-surat">Surat Rujukan FKTP</h2>
+        <div class="form-container">
+          <div class="form-header">
+            <div class="header">
+              <div class="form1">
+                <h4>No.Rujukan</h4>
+                <p>:12345678910</p>
+              </div>
+              <div class="form2">
+                <h4>FKTP</h4>
+                <p>:12543567</p>
+              </div>
+              <div class="form3">
+                <h4>Kabupaten/Kota</h4>
+                <p>:Kota Semarang(0173)</p>
+              </div>
+            </div>
+            <img class="barcode" src="/gambar/barcode.png" alt="" />
+          </div>
+
+          <div class="form-body">
+            <div class="form1">
+              <h4>Kepada Yth.TS Dokter</h4>
+              <p>: MATA</p>
+            </div>
+            <div class="form2">
+              <h4>Di</h4>
+              <p>: KLINIK UTAMA CANDI EYE CENTER</p>
+            </div>
+
+            <h3 class="pemeriksaan">
+              Mohon Pemeriksaan dan Penanganan Lebih Lanjut Pasien:
+            </h3>
+            <div class="isi">
+              <div class="form-bar">
+                <label class="label" for="Nama">Nama</label>
+                <span class="separator">:</span>
+                <input type="text" id="Nama" class="value" />
+              </div>
+
+              <div class="form-bar">
+                <label class="label" for="kartu">No Kartu BPJS</label>
+                <span class="separator">:</span>
+                <input type="text" id="kartu" class="value" />
+              </div>
+
+              <div class="form-bar">
+                <label class="label" for="Diagnosa">Diagnosa</label>
+                <span class="separator">:</span>
+                <select id="Diagnosa" name="Diagnosa" class="value">
+                  <option value="">-- Pilih Diagnosa --</option>
+                  <option value="katarak">Katarak</option>
+                  <option value="glaukoma">Glaukoma</option>
+                  <option value="miopi">Miopi</option>
+                  <option value="hipermetropi">Hipermetropi</option>
+                  <option value="trakhoma">Trakhoma</option>
+                </select>
+              </div>
+
+              <div class="form-bar">
+                <label class="label" for="tanggal">Tanggal Lahir</label>
+                <span class="separator">:</span>
+                <input type="date" id="tanggal" class="value" />
+              </div>
+
+              <div class="form-bar">
+                <label class="label" for="Gender">Jenis Kelamin</label>
+                <span class="separator">:</span>
+                <select id="Gender" name="gender" class="value">
+                  <option value="">-- Pilih Jenis Kelamin --</option>
+                  <option value="laki-laki">Laki-laki</option>
+                  <option value="perempuan">Perempuan</option>
+                </select>
+              </div>
+
+              <div class="form-bar">
+                <label class="label" for="kunjungan"
+                  >Tgl. Rencana Berkunjung</label
+                >
+                <span class="separator">:</span>
+                <input type="date" id="kunjungan" class="value" />
+              </div>
+              <div class="button-container">
+                <button class="btn-submit">SUBMIT</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
